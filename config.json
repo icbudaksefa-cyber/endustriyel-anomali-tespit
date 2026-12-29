@@ -1,0 +1,19 @@
+{
+  "model_name": "Model A (MSE)",
+  "threshold": 0.8764883659217952,
+  "threshold_percentile": 95,
+  "error_metric": "kayıt başına MSE (ölçekli uzay)",
+  "features": [
+    "Temperature",
+    "Vibration",
+    "Pressure",
+    "Motor_RPM",
+    "Current",
+    "Working_Hours"
+  ],
+  "huber_delta": 1.0,
+  "epochs": 20,
+  "batch_size": 32,
+  "learning_rate": 0.001,
+  "seed": 42
+}

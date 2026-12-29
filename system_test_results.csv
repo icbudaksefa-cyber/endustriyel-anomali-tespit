@@ -1,0 +1,11 @@
+﻿Test,Beklenen,Sonuç,Hata,Mesaj,Geçti
+Normal çalışma değerleri,NORMAL,NORMAL,0.24571818583263916,,True
+Aşırı sıcaklık,ANOMALİ,ANOMALİ,3.174244935524427,,True
+Yüksek titreşim,ANOMALİ,ANOMALİ,7.565195322600751,,True
+Negatif motor devri,GEÇERSİZ,GEÇERSİZ,,"'Motor_RPM' negatif olamaz, alınan değer: -1200.",True
+Eksik sensör bilgisi,GEÇERSİZ,GEÇERSİZ,,Eksik sensör bilgisi: 'Pressure' değeri verilmedi.,True
+Sayısal alana metin,GEÇERSİZ,GEÇERSİZ,,"'Current' sayısal olmalıdır, alınan değer: 'yüksek'.",True
+Tüm değerler sıfır,GEÇERSİZ,GEÇERSİZ,,Tüm sensör değerleri sıfır: makine kapalı veya sensör bağlantısı kopuk olabilir.,True
+"Aynı sensör, farklı bakım/arşiv kaydı",Aynı sonuç,M-01 NORMAL / M-02 NORMAL,0.24571818583263916,Hata farkı: 0.0e+00,True
+Kaydetme öncesi / yeniden yükleme sonrası,Eşleşme,450/450 eşleşti,,En büyük hata farkı: 0.0e+00,True
+Aralık içi 1.000 rastgele kayıt,Yanlış alarm <= %10,%6.6,,,True

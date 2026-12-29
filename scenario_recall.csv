@@ -1,0 +1,5 @@
+Scenario,Model A (MSE),Model B (MAE),Model C (Huber)
+Asiri_Isinma,1.0,1.0,1.0
+Basinc_Kaybi,0.8108,0.0811,0.7568
+Elektriksel_Asiri_Yuk,1.0,1.0,1.0
+Yuksek_Titresim,1.0,0.7368,1.0
